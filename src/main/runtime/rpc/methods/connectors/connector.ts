@@ -82,7 +82,10 @@ export const CONNECTOR_METHODS = [
         ...keyed
       })
       // Never sent, or refused outright: nothing reached the thread. A lost answer may have posted.
-      if (!sent || (!sent.ok && sent.status !== null && sent.status < 500)) {
+      if (
+        !sent ||
+        (!sent.ok && sent.status !== null && sent.status < 500 && sent.error !== 'post_uncertain')
+      ) {
         refused()
       }
       if (!sent) {
