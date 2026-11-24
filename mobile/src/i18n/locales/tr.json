@@ -219,7 +219,6 @@
       "addToMessage": "Mesaja ekle",
       "attachImage": "Görsel ekle",
       "cancelEditing": "Düzenlemeyi iptal et",
-      "placeholder": "Bir şey sorun; dosyalara başvurmak için @, komutlar için / kullanın",
       "saveEditedMessage": "Düzenlenen mesajı kaydet",
       "sendMessage": "Mesaj gönder",
       "sendQueue": "Sıraya al",
@@ -229,10 +228,7 @@
       "sendSteerHint": "Ajanın şu anda yaptığı işe katılır"
     },
     "contextUsage": {
-      "label": "Bağlam: {{used}} / {{window}} token kullanıldı (%{{percent}})",
-      "title": "Bağlam",
-      "estimated": "Son yanıta göre tahmin edilmiştir.",
-      "deferredNote": "İhtiyaç olduğunda yüklenir. Kullanılan toplama dahil değildir."
+      "title": "Bağlam"
     },
     "composerAttachments": {
       "attachedImage": "Ekli görsel",
@@ -243,7 +239,6 @@
       "uploadingFile": "{{name}} yükleniyor"
     },
     "composerPlaceholder": {
-      "prompt": "Bir şey sorun; dosyalara başvurmak için @, komutlar için / kullanın",
       "waitingForTerminal": "Terminal bekleniyor…"
     },
     "diffCard": {
@@ -443,8 +438,6 @@
       "xhighShort": "Çok yüksek"
     },
     "sessionOptionPickers": {
-      "agentWorking": "Ajan çalışıyor",
-      "backToModels": "Modellere dön",
       "dispatchUnconfirmed": "Ajana gönderildi, onaylanmadı",
       "modelFullAccessLabel": "Model, {{value}}, tam erişim",
       "modelLabel": "Model, {{value}}",
@@ -458,9 +451,6 @@
       "notReportedMarker": "Bildirilmedi",
       "moreModels": "Daha fazla model",
       "fewerModels": "Daha az model"
-    },
-    "sessionOptionSegments": {
-      "dispatchUnconfirmed": "Ajana gönderildi, onaylanmadı"
     },
     "stopButton": {
       "stopAgent": "Ajanı durdur",

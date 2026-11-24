@@ -227,7 +227,6 @@
       "addToMessage": "Добавить к сообщению",
       "attachImage": "Прикрепить изображение",
       "cancelEditing": "Отменить редактирование",
-      "placeholder": "Задайте вопрос; @ — файлы, / — команды",
       "saveEditedMessage": "Сохранить изменённое сообщение",
       "sendMessage": "Отправить сообщение",
       "sendQueue": "В очередь",
@@ -237,10 +236,7 @@
       "sendSteerHint": "Попадёт в то, что агент делает сейчас"
     },
     "contextUsage": {
-      "label": "Контекст: {{used}} из {{window}} токенов, использовано {{percent}}%",
-      "title": "Контекст",
-      "estimated": "Оценка по последнему ответу.",
-      "deferredNote": "Загружается по запросу. Не входит в использованный объём."
+      "title": "Контекст"
     },
     "composerAttachments": {
       "attachedImage": "Прикреплённое изображение",
@@ -251,7 +247,6 @@
       "uploadingFile": "Загрузка {{name}}"
     },
     "composerPlaceholder": {
-      "prompt": "Задайте вопрос; @ — файлы, / — команды",
       "waitingForTerminal": "Ожидание терминала…"
     },
     "diffCard": {
@@ -455,8 +450,6 @@
       "xhighShort": "Очень выс."
     },
     "sessionOptionPickers": {
-      "agentWorking": "Агент работает",
-      "backToModels": "Назад к моделям",
       "dispatchUnconfirmed": "Отправлено агенту — получение не подтверждено",
       "modelFullAccessLabel": "Модель: {{value}}, полный доступ",
       "modelLabel": "Модель: {{value}}",
@@ -470,9 +463,6 @@
       "notReportedMarker": "Нет данных",
       "moreModels": "Другие модели",
       "fewerModels": "Меньше моделей"
-    },
-    "sessionOptionSegments": {
-      "dispatchUnconfirmed": "Отправлено агенту — получение не подтверждено"
     },
     "stopButton": {
       "stopAgent": "Остановить агента",
